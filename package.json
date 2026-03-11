@@ -30,6 +30,9 @@
     "vue2-touch-events": "^2.1.0",
     "vuex": "^3.1.2"
   },
+  "resolutions": {
+    "axios": "0.30.3"
+  },
   "browserslist": [
     "> 1%",
     "last 2 versions"
